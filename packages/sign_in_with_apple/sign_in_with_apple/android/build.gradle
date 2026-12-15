@@ -1,5 +1,5 @@
-group 'com.aboutyou.dart_packages.sign_in_with_apple'
-version '1.0-SNAPSHOT'
+group = 'com.aboutyou.dart_packages.sign_in_with_apple'
+version = '1.0-SNAPSHOT'
 
 buildscript {
     ext.kotlin_version = '2.2.20'
@@ -26,7 +26,7 @@ apply plugin: 'com.android.library'
 android {
     compileSdk = 36
 
-    namespace 'com.aboutyou.dart_packages.sign_in_with_apple'
+    namespace = 'com.aboutyou.dart_packages.sign_in_with_apple'
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
